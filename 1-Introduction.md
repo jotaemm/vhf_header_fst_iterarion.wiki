@@ -11,13 +11,13 @@ By combining these characteristics with propagation conditions of VHF, which are
 
 A basic block diagram of the system as a whole is shown below:
 
-![basic_blockdiagram](https://github.com/user-attachments/assets/c2b7e08a-9ee1-41c9-83a7-e5f49294c3df)
+![fullsignal_blockdiagram](https://github.com/user-attachments/assets/82daa8d6-4046-4b7b-aa99-6488fb578dda)
 
 *Figure 1. Basic block diagram of the VHF-based wildfire communication system.*
 
 Three elements are shown in the picture above:
-- **Antenna**: device used to transmit and receive electromagnetic waves.  
-- **VHF Header**: electronic circuit that transforms the signals it receives.  
+- **Antenna**: device used to transmit and receive electromagnetic waves. It takes the output signal from the VHF Header, RF_O, and transmits it to the media. Furthermore, it receives the input signal, RF_I, and drives it to the VHF Header. 
+- **VHF Header**: electronic circuit that transforms the signals it receives. It takes the signal RF_I and converts it into FI_I. On the other hand, it converts the signal FI_O from LoRa module and converts it into RF_O  
 - **SX1271 module**: communication circuit that generates the signals to be transmitted, and recovers the information from the signal received.
 
 
