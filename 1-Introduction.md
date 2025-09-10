@@ -7,4 +7,6 @@ The positive aspects that LoRa offer are:
 - Low power consumption.
 - Robustness.
 
-By combining these characteristics with propagation conditions of VHF, which are better compared to 868 MHz, the communication system is expected to be improved drastically.
+By combining these characteristics with propagation conditions of VHF, which are better compared to 868 MHz at rural environments, the communication system is expected to be improved drastically. A basic block diagram of the system as a whole is shown below:
+<img width="3143" height="1271" alt="basic_block_diagram" src="https://github.com/user-attachments/assets/d1b7f306-e97f-481a-b9d0-1321fad8e898" />
+
