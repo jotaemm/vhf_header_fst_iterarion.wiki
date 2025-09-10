@@ -9,4 +9,9 @@ The positive aspects that LoRa offer are:
 
 By combining these characteristics with propagation conditions of VHF, which are better compared to 868 MHz at rural environments, the communication system is expected to be improved drastically. A basic block diagram of the system as a whole is shown below:
 <img width="3143" height="1271" alt="basic_block_diagram" src="https://github.com/user-attachments/assets/d1b7f306-e97f-481a-b9d0-1321fad8e898" />
+Three elements are shown in the picture above:
+- Antenna: device used to transmit and receive electromagnetic waves.
+- VHF Header: electronic circuit that transforms the signals it receives.
+- SX1271 module: communication circuit that generates the signals to be transmitted, and recover the information from the signal received.
+
 
