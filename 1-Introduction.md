@@ -13,9 +13,7 @@ A basic block diagram of the system as a whole is shown below:
 
 ![basic_blockdiagram](https://github.com/user-attachments/assets/c2b7e08a-9ee1-41c9-83a7-e5f49294c3df)
 
-*Figure 1. Basic block diagram of the VHF-based wildfire communication 
-
-system.*
+*Figure 1. Basic block diagram of the VHF-based wildfire communication system.*
 
 Three elements are shown in the picture above:
 - **Antenna**: device used to transmit and receive electromagnetic waves.  
