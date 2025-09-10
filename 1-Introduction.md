@@ -22,8 +22,4 @@ Three elements are shown in the picture above:
 - **VHF Header**: electronic circuit that transforms the signals it receives.  
 - **SX1271 module**: communication circuit that generates the signals to be transmitted, and recovers the information from the signal received.
 
-- Antenna: device used to transmit and receive electromagnetic waves.
-- VHF Header: electronic circuit that transforms the signals it receives.
-- SX1271 module: communication circuit that generates the signals to be transmitted, and recover the information from the signal received.
-
 
